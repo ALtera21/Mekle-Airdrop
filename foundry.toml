@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings=['@openzeppelin/=lib/openzeppelin-contracts/',
+            '@foundry-devops/=lib/foundry-devops/']
+
+fs_permissions=[{ access = 'read-write', path = './'}]
+
+[lint]
+exclude_lints = ["mixed-case-variable", "screaming-snake-case-immutable", "unsafe-typecast", "mixed-case-function", "unwrapped-modifier-logic", "asm-keccak256"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
